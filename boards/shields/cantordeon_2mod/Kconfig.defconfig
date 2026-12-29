@@ -1,8 +1,12 @@
+if SHIELD_LEFT || SHIELD_RIGHT_CENTRAL
+
 config ZMK_SPLIT
     default y
 
 config ZMK_SPLIT_BLE
     default y
+
+endif  # Any split
 
 if SHIELD_RIGHT_CENTRAL
 
