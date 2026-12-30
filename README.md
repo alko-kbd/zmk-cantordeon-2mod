@@ -6,7 +6,11 @@ Keyboard Maintainer: [alko](https://github.com/alko-kbd/zmk-cantordeon-2mod) [al
 
 Web Site: [cornedeon.ru](https://cornedeon.ru)
 
+
 ![Cantordeon_2mod](pics/cantordeon-2mod.jpg)
+
+[Keymap](pics/cantordeon-keymap.svg)
+
 
 ## Local build
 
